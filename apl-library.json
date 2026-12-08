@@ -1,0 +1,20 @@
+{
+  "name": "google_cloud_mldiagnostics",
+  "package": "google-cloud-mldiagnostics",
+  "version": "1.0.0",
+  "title": "مكتبة google_cloud_mldiagnostics — مكتبة google_cloud_mldiagnostics للغة APL للغة APL",
+  "description": "مكتبة google_cloud_mldiagnostics للغة APL. كلمات عربية للغة APL تلف حزمة google_cloud_mldiagnostics.",
+  "entry": "google_cloud_mldiagnostics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-cloud-mldiagnostics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "google_cloud_mldiagnostics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-google_cloud_mldiagnostics"
+}
