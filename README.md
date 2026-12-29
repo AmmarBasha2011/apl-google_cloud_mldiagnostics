@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة google_cloud_mldiagnostics للغة APL
 
 مكتبة google_cloud_mldiagnostics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `google_cloud_mldiagnostics`.
